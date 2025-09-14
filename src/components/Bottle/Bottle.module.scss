@@ -1,0 +1,9 @@
+.bottle {
+  position: absolute;
+  transform-origin: 50% 50%;
+  transform: translate(-50%, -50%) rotate(0deg);
+  max-width: 30vw;
+  max-height: 18vh;
+  object-fit: contain;
+  z-index: 10;
+}
